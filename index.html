@@ -1,17 +1,471 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My First Website</title>
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <h1>My Development Environment Works!</h1>
-    <p>HTML and CSS are working.</p>
 
-    <button onclick="sayHello()">Test JavaScript</button>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Muneef Ullah is a Software Engineering student interested in software development, AI, and building practical applications.">
+
+    <title>Muneef Ullah | Software Developer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="#home" class="logo">Muneef<span>.</span></a>
+
+            <button class="menu-toggle" id="menu-toggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact" class="nav-contact">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero container" id="home">
+
+            <div class="hero-content">
+
+                <p class="hero-greeting">SOFTWARE ENGINEERING STUDENT</p>
+
+                <h1>
+                    Hi, I'm <span>Muneef Ullah.</span>
+                </h1>
+
+                <h2>
+                    I turn ideas into software.
+                </h2>
+
+                <p class="hero-description">
+                    I am a Software Engineering student interested in
+                    building applications, solving programming problems,
+                    and exploring artificial intelligence.
+                    I believe in learning by building and improving
+                    through practical experience.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        View My Work
+                    </a>
+
+                    <a href="#contact" class="btn btn-outline">
+                        Get In Touch
+                    </a>
+                </div>
+
+                <div class="social-links">
+                    <a href="https://github.com/fluttercodecraft"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        GitHub ↗
+                    </a>
+                </div>
+
+            </div>
+
+
+            <div class="hero-visual">
+
+                <div class="profile-card">
+
+                    <div class="profile-circle">MU</div>
+
+                    <h3>Muneef Ullah</h3>
+
+                    <p>Software Engineering Student</p>
+
+                    <div class="profile-status">
+                        <span></span>
+                        Always learning and building
+                    </div>
+
+                    <div class="floating-tag tag-one">Python</div>
+                    <div class="floating-tag tag-two">AI / ML</div>
+                    <div class="floating-tag tag-three">Flutter</div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- About Section -->
+        <section class="section container" id="about">
+
+            <div class="section-heading">
+                <p class="section-label">A LITTLE ABOUT ME</p>
+                <h2>About <span>Me</span></h2>
+            </div>
+
+            <div class="about-content">
+
+                <div class="about-text">
+
+                    <h3>Curious about technology. Focused on building.</h3>
+
+                    <p>
+                        I am pursuing a BS in Software Engineering at
+                        the University of Engineering and Technology,
+                        Mardan.
+                    </p>
+
+                    <p>
+                        My interests include software development,
+                        artificial intelligence, machine learning,
+                        and mobile applications.
+                    </p>
+
+                    <p>
+                        I enjoy understanding how things work,
+                        solving challenging problems, and applying
+                        what I learn through projects.
+                    </p>
+
+                    <p>
+                        My goal is to grow into a skilled software
+                        engineer with strong expertise in AI and
+                        machine learning.
+                    </p>
+
+                </div>
+
+
+                <div class="about-details">
+
+                    <div class="detail-card">
+                        <span class="detail-number">01</span>
+                        <h4>Build</h4>
+                        <p>Developing practical software and applications.</p>
+                    </div>
+
+                    <div class="detail-card">
+                        <span class="detail-number">02</span>
+                        <h4>Explore</h4>
+                        <p>Learning about AI, machine learning, and technology.</p>
+                    </div>
+
+                    <div class="detail-card">
+                        <span class="detail-number">03</span>
+                        <h4>Improve</h4>
+                        <p>Strengthening my skills through practice and projects.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Skills Section -->
+        <section class="section section-alt" id="skills">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="section-label">MY TECHNICAL TOOLKIT</p>
+                    <h2>Skills & <span>Technologies</span></h2>
+                    <p class="section-subtitle">
+                        Technologies I use and continue to develop
+                        my skills in.
+                    </p>
+                </div>
+
+
+                <div class="skills-grid">
+
+                    <div class="skill-card">
+                        <div class="skill-icon">Py</div>
+                        <h3>Python</h3>
+                        <p>Programming and data handling</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">C++</div>
+                        <h3>C++</h3>
+                        <p>Programming and OOP</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">FL</div>
+                        <h3>Flutter & Dart</h3>
+                        <p>Mobile application development</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">DB</div>
+                        <h3>SQL & Databases</h3>
+                        <p>Database management and queries</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">HT</div>
+                        <h3>HTML & CSS</h3>
+                        <p>Web structure and design</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">JS</div>
+                        <h3>JavaScript</h3>
+                        <p>Interactive web development</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">FB</div>
+                        <h3>Firebase</h3>
+                        <p>Backend services for applications</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">GH</div>
+                        <h3>Git & GitHub</h3>
+                        <p>Version control and project management</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Projects Section -->
+        <section class="section container" id="projects">
+
+            <div class="section-heading">
+                <p class="section-label">SELECTED WORK</p>
+                <h2>Projects I've <span>Built</span></h2>
+                <p class="section-subtitle">
+                    Practical work that reflects what I learn
+                    and create.
+                </p>
+            </div>
+
+
+            <div class="projects-grid">
+
+                <article class="project-card">
+
+                    <div class="project-top">
+                        <span class="project-category">Academic Project</span>
+                        <span class="project-symbol">01</span>
+                    </div>
+
+                    <h3>StudyMate</h3>
+
+                    <p>
+                        A student academic management application
+                        designed to bring courses, notes, assignments,
+                        quizzes, and academic activities into one place.
+                    </p>
+
+                    <div class="project-tech">
+                        <span>Flutter</span>
+                        <span>Dart</span>
+                        <span>Firebase</span>
+                    </div>
+
+                    <a href="https://github.com/fluttercodecraft"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="project-link">
+                        Explore My GitHub ↗
+                    </a>
+
+                </article>
+
+
+                <article class="project-card">
+
+                    <div class="project-top">
+                        <span class="project-category">Mobile Application</span>
+                        <span class="project-symbol">02</span>
+                    </div>
+
+                    <h3>COVID-19 Tracker</h3>
+
+                    <p>
+                        A mobile application that uses API data
+                        to display COVID-19 statistics for Pakistan
+                        and other countries.
+                    </p>
+
+                    <div class="project-tech">
+                        <span>Flutter</span>
+                        <span>Dart</span>
+                        <span>API</span>
+                    </div>
+
+                    <a href="https://github.com/fluttercodecraft"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="project-link">
+                        Explore My GitHub ↗
+                    </a>
+
+                </article>
+
+
+                <article class="project-card">
+
+                    <div class="project-top">
+                        <span class="project-category">Web Development</span>
+                        <span class="project-symbol">03</span>
+                    </div>
+
+                    <h3>Personal Portfolio</h3>
+
+                    <p>
+                        A personal website created to present my
+                        background, technical interests, projects,
+                        and development journey.
+                    </p>
+
+                    <div class="project-tech">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                    <a href="https://github.com/fluttercodecraft"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="project-link">
+                        Explore My GitHub ↗
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- Education Section -->
+        <section class="section section-alt" id="education">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="section-label">ACADEMIC BACKGROUND</p>
+                    <h2>My <span>Education</span></h2>
+                </div>
+
+
+                <div class="education-card">
+
+                    <div class="education-year">
+                        2024 — 2028
+                    </div>
+
+                    <div class="education-info">
+
+                        <h3>BS Software Engineering</h3>
+
+                        <h4>
+                            University of Engineering and Technology, Mardan
+                        </h4>
+
+                        <p>
+                            Department of Computer Software Engineering.
+                            Building a foundation in software development,
+                            programming, algorithms, and computer science.
+                        </p>
+
+                        <span class="education-status">
+                            Currently Studying
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Contact Section -->
+        <section class="section container" id="contact">
+
+            <div class="contact-box">
+
+                <p class="section-label">GET IN TOUCH</p>
+
+                <h2>
+                    Let's connect and
+                    <span>share ideas.</span>
+                </h2>
+
+                <p>
+                    Interested in technology, collaboration,
+                    or exchanging ideas? Feel free to connect with me.
+                </p>
+
+                <a href="https://github.com/fluttercodecraft"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-primary">
+                    Connect on GitHub
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <a href="#home" class="logo">Muneef<span>.</span></a>
+
+            <p>
+                © <span id="current-year"></span> Muneef Ullah.
+                Built with curiosity and purpose.
+            </p>
+
+            <a href="#home" class="back-to-top">
+                Back to Top ↑
+            </a>
+
+        </div>
+
+    </footer>
+
 
     <script src="script.js"></script>
-  </body>
+
+</body>
 </html>
