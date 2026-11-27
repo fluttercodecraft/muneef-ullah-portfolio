@@ -1,4 +1,4 @@
- 
+
 /* =========================================
    1. GLOBAL SETTINGS
 ========================================= */
@@ -264,7 +264,7 @@ section {
 
 
 /* =========================================
-   4. PROFILE CARD
+   4. PROFILE CARD AND PROFILE IMAGE
 ========================================= */
 
 .hero-visual {
@@ -297,45 +297,54 @@ section {
     box-shadow: var(--shadow-hover);
 }
 
-/* Decorative circle: full name remains displayed below it. */
+/* Circular profile image */
 
 .profile-circle {
     width: 150px;
     height: 150px;
+    flex-shrink: 0;
     border-radius: 50%;
     margin-bottom: 25px;
     position: relative;
     overflow: hidden;
-    font-size: 0;
-    color: transparent;
-    background:
-        radial-gradient(circle at 35% 30%, #ffffff 0 8%, transparent 9%),
-        radial-gradient(circle at 65% 65%, #b9e8d0 0 10%, transparent 11%),
-        linear-gradient(135deg, #9bd4f5, #bcebd2);
-    box-shadow: 0 10px 30px rgba(49, 139, 210, 0.15);
+
+    background: var(--primary-light);
+    border: 4px solid var(--white);
+
+    box-shadow: 0 10px 30px rgba(49, 139, 210, 0.18);
 }
 
-.profile-circle::before,
-.profile-circle::after {
-    content: "";
-    position: absolute;
-    border: 2px solid rgba(255, 255, 255, 0.7);
+/* Actual photograph */
+
+.profile-circle img {
+    width: 100%;
+    height: 100%;
+    display: block;
+
+    object-fit: cover;
+    object-position: center;
+
     border-radius: 50%;
 }
 
-.profile-circle::before {
-    width: 110px;
-    height: 110px;
-    top: 18px;
-    left: 18px;
+/* Fallback when image cannot load */
+
+.image-fallback {
+    display: none;
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+
+    padding: 15px;
+    color: var(--primary-dark);
+    font-size: 0.9rem;
+    font-weight: 700;
+    text-align: center;
 }
 
-.profile-circle::after {
-    width: 65px;
-    height: 65px;
-    top: 40px;
-    left: 40px;
-    background: rgba(255, 255, 255, 0.18);
+.profile-circle.image-error .image-fallback {
+    display: flex;
 }
 
 .profile-card h3 {
@@ -367,6 +376,8 @@ section {
     background: var(--green);
     animation: pulse 1.8s infinite;
 }
+
+/* Floating technology labels */
 
 .floating-tag {
     position: absolute;
