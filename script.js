@@ -290,7 +290,6 @@ function initializeRevealAnimations() {
         });
 
         return;
-
     }
 
 
